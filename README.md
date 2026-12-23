@@ -24,3 +24,23 @@ npm run build       # regenerates index.js and core.js
 
 CI runs the type check, rebuilds the artifacts (failing if the committed
 files are stale), and runs the tests on every push and pull request.
+
+## Architecture
+
+```mermaid
+flowchart TD
+    A["index.js: ask for a level and URL"] --> B["src/index.ts: fetch the page"]
+    B --> C["src/core.ts: extract words, count and rank them"]
+    C --> D["Print up to 50 words with counts"]
+    E["npm run build"] --> F["Compiled index.js and core.js"]
+```
+
+## Local setup
+
+```mermaid
+flowchart TD
+    A["Node.js and npm"] --> B["npm ci"]
+    B --> C["node index.js"]
+    B --> D["npm run typecheck and npm test"]
+    B --> E["npm run build after changing TypeScript"]
+```
