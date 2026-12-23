@@ -1,5 +1,7 @@
 # cli-language-cards-from-page
 
+> Promo video: [Watch the 8 second promo](promo/promo.mp4)
+
 Extract advanced words from a webpage based on your language level.
 
 ## Usage
