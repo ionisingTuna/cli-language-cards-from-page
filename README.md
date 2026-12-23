@@ -2,6 +2,14 @@
 
 Extract advanced words from a webpage based on your language level.
 
+## Screenshots
+
+Synthetic examples with fictional data.
+
+![Synthetic terminal showing words above B1 level from a fictional page](screenshots/terminal-results.png)
+
+![Synthetic word cards ranked by CEFR level and frequency](screenshots/word-cards.png)
+
 ## Usage
 ```
 node index.js
