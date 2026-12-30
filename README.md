@@ -52,3 +52,14 @@ flowchart TD
     B --> D["npm run typecheck and npm test"]
     B --> E["npm run build after changing TypeScript"]
 ```
+
+## Optional error reporting
+
+The CLI runs without Sentry by default. An operator can explicitly opt in by
+setting `LANGUAGE_CARDS_CLI_SENTRY_ENABLED=true` and `LANGUAGE_CARDS_CLI_SENTRY_DSN` to
+an HTTPS Sentry project DSN. `LANGUAGE_CARDS_CLI_SENTRY_ENVIRONMENT` can label
+the deployment.
+
+A failing command sends a fixed error category only. No arguments, fetched
+content, local filenames, request data, user data or raw errors are sent.
+Local output and exit behavior are unchanged.
